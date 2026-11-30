@@ -10,8 +10,8 @@ http:
     type: json
     data: |2-
         {
-          "name": "Test Teacher5",
-          "email": "Teacher5@Example.com",
+          "name": "Test Teacher8",
+          "email": "Teacher8@Example.com",
           "password": "a-long-password-test",
           "professionalField": "teacher"
         }
